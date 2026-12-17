@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yasir Peker — lanierc</title>
+  <meta name="description" content="Yasir Peker'in Linux ve sistem programlama projeleri. ZelixOS, ScratchOS, AppDesk ve geliştirme notları.">
+  <meta property="og:title" content="Yasir Peker — lanierc">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:description" content="Linux dağıtımından işletim sistemi çekirdeğine, projelerim ve geliştirme notlarım.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="ust">
+<div class="frame">
+  <header>
+    <a class="brand" href="#ust"><img width="26" height="26" src="favicon.svg" alt="">lanierc</a>
+    <nav aria-label="Ana menü">
+      <a href="#projeler">projeler</a>
+      <a href="#yazilar">yazılar</a>
+      <a href="#hakkimda">hakkımda</a>
+    </nav>
+    <label hidden id="theme">tema
+      <select aria-label="Tema">
+        <option value="system">sistem</option>
+        <option value="light">açık</option>
+        <option value="dark">koyu</option>
+      </select>
+    </label>
+  </header>
+  <main>
+    <div class="hero">
+      <h1><svg aria-label="lanierc" class="mark" role="img" shape-rendering="crispEdges" viewBox="0 0 37 7"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM1 1h1v1h-1zM1 2h1v1h-1zM1 3h1v1h-1zM1 4h1v1h-1zM1 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 3h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM7 4h1v1h-1zM8 4h1v1h-1zM4 5h1v1h-1zM8 5h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM7 6h1v1h-1zM8 6h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM12 2h1v1h-1zM13 2h1v1h-1zM10 3h1v1h-1zM14 3h1v1h-1zM10 4h1v1h-1zM14 4h1v1h-1zM10 5h1v1h-1zM14 5h1v1h-1zM10 6h1v1h-1zM14 6h1v1h-1zM17 0h1v1h-1zM16 2h1v1h-1zM17 2h1v1h-1zM17 3h1v1h-1zM17 4h1v1h-1zM17 5h1v1h-1zM16 6h1v1h-1zM17 6h1v1h-1zM18 6h1v1h-1zM21 2h1v1h-1zM22 2h1v1h-1zM23 2h1v1h-1zM20 3h1v1h-1zM24 3h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM20 5h1v1h-1zM21 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM26 2h1v1h-1zM28 2h1v1h-1zM29 2h1v1h-1zM26 3h1v1h-1zM27 3h1v1h-1zM30 3h1v1h-1zM26 4h1v1h-1zM26 5h1v1h-1zM26 6h1v1h-1zM33 2h1v1h-1zM34 2h1v1h-1zM35 2h1v1h-1zM36 2h1v1h-1zM32 3h1v1h-1zM32 4h1v1h-1zM32 5h1v1h-1zM33 6h1v1h-1zM34 6h1v1h-1zM35 6h1v1h-1zM36 6h1v1h-1z"></path></svg></h1>
+      <div class="intro">
+        <div>
+          <strong>Yasir Peker</strong>
+          <p>Linux dağıtımı, işletim sistemi çekirdeği ve küçük masaüstü araçları geliştiriyorum.</p>
+        </div>
+        <div class="links">
+          <a class="primary" href="#projeler">projeler ↓</a>
+          <a href="https://github.com/lanierc">GitHub</a>
+        </div>
+      </div>
+    </div>
+    <section id="projeler">
+      <h2>projeler <small>03</small></h2>
+      <article id="zelixos">
+        <h3><small>01 /</small> ZelixOS <span>Linux dağıtımı</span></h3>
+        <div class="project">
+          <div class="visual">
+            <a href="img/zelixos.webp" aria-label="ZelixOS ekran görüntüsünü büyüt"><img alt="ZelixOS kurulum aracının ekran görüntüsü" class="shot" height="786" src="img/zelixos.webp" width="1400"/></a>
+          </div>
+          <div class="info">
+            <p>Arch Linux tabanlı, rolling release bir dağıtım. Sade bir monokrom masaüstüyle gelir, gereksiz uygulama kurmaz. Neyi ekleyeceğine sen karar verirsin.</p>
+            <dl>
+              <div><dt>temel</dt><dd>Arch Linux</dd></div>
+              <div><dt>masaüstü</dt><dd>KDE Plasma</dd></div>
+              <div><dt>sürüm modeli</dt><dd>rolling</dd></div>
+              <div><dt>paket yöneticisi</dt><dd>pacman</dd></div>
+              <div><dt>sürüm adı</dt><dd>Aurora</dd></div>
+            </dl>
+            <div class="links"><a href="https://zelixos.com/">zelixos.com</a><a href="https://github.com/ZelixOS">GitHub</a><a href="https://github.com/lanierc/zelixos-website">sitenin kodu</a></div>
+          </div>
+        </div>
+        <details class="tools">
+          <summary>ZelixOS araçları ve depoları</summary>
+          <ul>
+            <li><a href="https://github.com/ZelixOS/zelixins"><b>zelixins</b><span>Grafik kurulum aracı. Python ve PyQt6.</span></a></li>
+            <li><a href="https://github.com/ZelixOS/zelix-updater"><b>zelix-updater</b><span>Pacman güncellemelerini denetleyip kuran arayüz.</span></a></li>
+            <li><a href="https://github.com/ZelixOS/zelix-repo"><b>zelix-repo</b><span>ZelixOS paket deposu.</span></a></li>
+            <li><a href="https://github.com/ZelixOS/zelixiso"><b>zelixiso</b><span>ISO imajı ve sürümler.</span></a></li>
+          </ul>
+        </details>
+      </article>
+      <article id="scratchos">
+        <h3><small>02 /</small> ScratchOS <span>işletim sistemi</span></h3>
+        <div class="project">
+          <div class="visual">
+            <a href="img/scratchos.webp" aria-label="ScratchOS ekran görüntüsünü büyüt"><img alt="ScratchOS grafik arayüzünün ekran görüntüsü" class="shot" height="597" loading="lazy" src="img/scratchos.webp" width="793"/></a>
+          </div>
+          <div class="info">
+            <p>C ve Assembly ile sıfırdan yazdığım, Unix benzeri hobi işletim sistemi. Donanımı alt seviyede anlamak ve ZelixOS'u geliştirmek için başladım.</p>
+            <p>Bellek yönetimi, çoklu görev, dosya sistemi, TCP/IP yığını ve kendi grafik arayüzü var.</p>
+            <dl>
+              <div><dt>mimari</dt><dd>x86, 32 bit</dd></div>
+              <div><dt>çekirdek</dt><dd>monolitik</dd></div>
+              <div><dt>dil</dt><dd>C, ASM</dd></div>
+              <div><dt>lisans</dt><dd>MIT</dd></div>
+            </dl>
+            <div class="links"><a href="https://github.com/lanierc/ScratchOS">GitHub</a></div>
+          </div>
+        </div>
+      </article>
+      <article id="appdesk">
+        <h3><small>03 /</small> AppDesk <span>masaüstü aracı</span></h3>
+        <div class="project">
+          <div class="visual">
+            <figure>
+              <div>uygulama.AppImage</div>
+              ↓
+              <div class="process">AppDesk</div>
+              ↓
+              <div>uygulama.desktop</div>
+              <figcaption>Uygulama artık başlatıcıda görünür.</figcaption>
+            </figure>
+          </div>
+          <div class="info">
+            <p>AppImage dosyaları için .desktop kaydı oluşturur. Böylece uygulaman wofi, rofi ya da kullandığın başlatıcıda görünür.</p>
+            <dl>
+              <div><dt>dil</dt><dd>Python</dd></div>
+              <div><dt>platform</dt><dd>Linux</dd></div>
+            </dl>
+            <div class="links"><a href="https://github.com/lanierc/AppDesk">GitHub</a></div>
+          </div>
+        </div>
+      </article>
+    </section>
+    <section id="yazilar">
+      <h2>yazılar <small>02</small></h2>
+      <details>
+        <summary>ZelixOS ve ScratchOS arasındaki fark ne?</summary>
+        <div class="note">
+          <p>Bir bilgisayarı açınca karşıma nasıl bir masaüstü çıkmalı? ZelixOS üzerinde çalışırken bu soruyla başlıyorum. Arch Linux ve KDE Plasma üzerine sade bir masaüstü kuruyorum. Hangi ek uygulamaların kurulacağını kullanıcıya bırakıyorum.</p>
+          <p>ScratchOS’ta ise bir pencerenin içinde çalışan programa belleği kimin ayırdığıyla ilgileniyorum. Birden fazla program açıkken işlemci sırasının hangisinde olduğuna çekirdek karar veriyor. Bu mekanizmaları anlamak için kendi çekirdeğimi C ve Assembly ile yazmaya başladım.</p>
+          <p>İki projenin de grafik arayüzü var. <a href="#zelixos">ZelixOS</a> Linux çekirdeğini kullanıyor. <a href="#scratchos">ScratchOS</a> ise kendi çekirdeği üzerinde çalışıyor.</p>
+        </div>
+      </details>
+      <details>
+        <summary>AppImage dosyası uygulama menüsüne nasıl girer?</summary>
+        <div class="note">
+          <p>Bir AppImage dosyasını indirip çalıştırdığında uygulamayı her seferinde dosya yöneticisinden açman gerekebilir. Uygulama menüsünde bir kısayol oluşturmak için bir <code>.desktop</code> kaydı kullanabilirsin.</p>
+          <p>Bu kaydın <code>Name</code> alanı menüde gördüğün adı, <code>Exec</code> alanı ise uygulamayı başlatacak komutu belirtir. <a href="#appdesk">AppDesk</a> bu kaydı senin için oluşturur.</p>
+          <p>Dosyayı sonradan başka bir klasöre taşırsan eski yol artık çalışmaz. Böyle bir durumda kaydı yeni dosya yoluyla tekrar oluşturabilirsin.</p>
+        </div>
+      </details>
+    </section>
+    <section id="hakkimda">
+      <h2>hakkımda</h2>
+      <div class="note">
+        <p>Ben Yasir. GitHub’da <a href="https://github.com/lanierc">lanierc</a> adını kullanıyorum. Donanımın nasıl çalıştığını anlamak için ScratchOS’u sıfırdan yazmaya başladım. Bu projedeki hedeflerimden biri de ZelixOS’u geliştirmek.</p>
+        <p>ZelixOS’u CyberPlus Studios adı altında geliştiriyorum. Amacım ilk açılıştan itibaren tutarlı görünen, kullanıcının kendi ihtiyaçlarına göre şekillendirebildiği bir sistem kurmak.</p>
+        <p>Bir hata bulduysan veya bir fikrin varsa ilgili projenin GitHub deposunda bir konu açabilirsin.</p>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <span>© Yasir Peker</span>
+    <a href="https://github.com/lanierc">GitHub</a>
+    <a href="#ust">yukarı ↑</a>
+  </footer>
+</div>
+<dialog aria-labelledby="caption">
+  <form method="dialog"><span id="caption"></span><button type="button" id="zoom">1:1</button><button autofocus>kapat ×</button></form>
+  <div class="canvas"><img alt=""></div>
+</dialog>
+</body>
+</html>
